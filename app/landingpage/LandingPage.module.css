@@ -1,0 +1,381 @@
+/* Desktop (ab 900px): Text links, Porträt rechts */
+
+.page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 54fr) minmax(0, 46fr);
+  background: #fbf8f3;
+  color: #16120f;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  box-sizing: border-box;
+  padding: 44px clamp(24px, 4.2vw, 60px) 48px;
+}
+
+.message {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  max-width: 640px;
+  margin-block: auto;
+}
+
+.electionPill {
+  margin: 0;
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px 8px 12px;
+  border-radius: 999px;
+  background: #16120f;
+  color: #fbf8f3;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #ff3b55;
+}
+
+.name {
+  margin: 0;
+  font-family: Archivo, sans-serif;
+  font-weight: 900;
+  font-size: clamp(64px, 7.4vw, 116px);
+  line-height: 0.92;
+  letter-spacing: -0.035em;
+}
+
+.claim {
+  margin: 0;
+  max-width: 560px;
+  font-family: Archivo, sans-serif;
+  font-weight: 700;
+  font-size: clamp(26px, 2.6vw, 38px);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+.accent {
+  color: #e4022a;
+}
+
+.slogan {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #3d3631;
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.ctaItem {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ctaPrimary,
+.ctaSecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 60px;
+  box-sizing: border-box;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: Archivo, sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.ctaPrimary {
+  padding: 0 30px;
+  background: #e4022a;
+  color: #fff;
+}
+
+.ctaPrimary:hover {
+  background: #c10022;
+}
+
+.ctaSecondary {
+  padding: 0 28px;
+  border: 2px solid #16120f;
+  color: #16120f;
+}
+
+.ctaSecondary:hover {
+  background: #16120f;
+  color: #fbf8f3;
+}
+
+/* 30px = Innenabstand der Buttons, damit die Unterzeile bündig mit dem Button-Text steht */
+.ctaCaption {
+  padding-left: 30px;
+  font-size: 14px;
+  color: #5b534d;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  max-width: 720px;
+}
+
+.card {
+  flex: 1 1 300px;
+  min-width: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px;
+  background: #fff;
+  border: 1.5px solid #e9e1d6;
+  border-radius: 18px;
+  color: #16120f;
+  text-decoration: none;
+  transition: border-color 0.15s, transform 0.15s;
+}
+
+.card:hover {
+  border-color: #e4022a;
+  transform: translateY(-2px);
+}
+
+.cardIcon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #fde7ea;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.cardText {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cardTitle {
+  font-family: Archivo, sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  white-space: nowrap;
+}
+
+.cardSubtitle {
+  font-size: 14px;
+  line-height: 1.35;
+  color: #5b534d;
+  white-space: nowrap;
+}
+
+/* Hintergrund = exakt die Hintergrundfarbe des Porträts, damit das Bild nahtlos übergeht */
+.visual {
+  position: relative;
+  overflow: hidden;
+  background: #e4022a;
+}
+
+.portrait {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 90%;
+  width: auto;
+  max-width: none;
+  display: block;
+}
+
+.logo {
+  position: absolute;
+  top: 40px;
+  left: 36px;
+  width: 150px;
+}
+
+.sticker {
+  position: absolute;
+  top: 40px;
+  right: 32px;
+  width: 172px;
+  height: 172px;
+  border-radius: 50%;
+  background: #fbf8f3;
+  color: #16120f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  text-align: center;
+  transform: rotate(8deg);
+  box-shadow: 0 10px 30px rgba(80, 0, 12, 0.28);
+}
+
+.stickerDate {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #5b534d;
+}
+
+.stickerList {
+  font-family: Archivo, sans-serif;
+  font-weight: 900;
+  font-size: 34px;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: #e4022a;
+}
+
+.stickerAction {
+  font-family: Archivo, sans-serif;
+  font-weight: 800;
+  font-size: 22px;
+  line-height: 1.1;
+}
+
+/* Mobile (unter 900px): Porträt oben, Inhalt darunter */
+
+@media (max-width: 899px) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .visual {
+    order: -1;
+    height: 400px;
+    overflow: visible;
+  }
+
+  .portrait {
+    height: 352px;
+  }
+
+  .logo {
+    top: 20px;
+    left: 20px;
+    width: 110px;
+  }
+
+  /* Sticker sitzt halb auf dem Foto, halb auf dem hellen Bereich */
+  .sticker {
+    top: auto;
+    right: 16px;
+    bottom: -38px;
+    z-index: 1;
+    width: 118px;
+    height: 118px;
+    gap: 1px;
+    box-shadow: 0 8px 22px rgba(80, 0, 12, 0.28);
+  }
+
+  .stickerDate {
+    font-size: 10px;
+  }
+
+  .stickerList {
+    font-size: 23px;
+  }
+
+  .stickerAction {
+    font-size: 16px;
+  }
+
+  .content {
+    gap: 32px;
+    padding: 58px 20px 36px;
+  }
+
+  .message {
+    gap: 18px;
+    max-width: none;
+    margin-block: 0;
+  }
+
+  .electionPill {
+    gap: 8px;
+    padding: 7px 14px 7px 11px;
+    font-size: 13px;
+  }
+
+  .dot {
+    width: 7px;
+    height: 7px;
+  }
+
+  .name {
+    font-size: 62px;
+  }
+
+  .claim {
+    font-size: 25px;
+    line-height: 1.18;
+  }
+
+  .slogan {
+    gap: 8px;
+    font-size: 18px;
+  }
+
+  .ctaRow {
+    flex-direction: column;
+    margin-top: 8px;
+  }
+
+  .ctaItem {
+    gap: 6px;
+  }
+
+  .ctaPrimary,
+  .ctaSecondary {
+    min-height: 56px;
+    gap: 10px;
+  }
+
+  .ctaCaption {
+    padding-left: 0;
+    text-align: center;
+    font-size: 13px;
+  }
+
+  .cards {
+    flex-direction: column;
+    gap: 12px;
+    max-width: none;
+  }
+
+  .card {
+    flex: none;
+  }
+}
